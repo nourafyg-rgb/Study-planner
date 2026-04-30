@@ -14,7 +14,5 @@ A gamified app that turns your scary syllabus into a simple daily schedule.
 1. Enter your subject name in the sidebar.
 2. Type in how many chapters you have.
 3. Click "Generate" and check your calendar!
-## Built With
-* Python
-* Streamlit (for the website look)
-* Pandas (for the data math)
+## 
+created by Noura Alghanim help with gemni ai
